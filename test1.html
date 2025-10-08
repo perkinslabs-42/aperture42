@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aperture 42</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #0b0c10;
+      color: #c5c6c7;
+    }
+    header {
+      background-color: #1f2833;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #66fcf1;
+    }
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1.2rem;
+      color: #45a29e;
+    }
+    main {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    .summary {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+    .fact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .fact-box {
+      background-color: #1f2833;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(102, 252, 241, 0.2);
+      transition: transform 0.2s ease;
+    }
+    .fact-box:hover {
+      transform: scale(1.03);
+    }
+    .fact-box h3 {
+      margin-top: 0;
+      color: #66fcf1;
+      font-size: 1.2rem;
+    }
+    .fact-box p {
+      margin: 0.5rem 0 0;
+      font-size: 1rem;
+      color: #c5c6c7;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #1f2833;
+      color: #45a29e;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Aperture 42</h1>
+    <p>Where math meets the stars</p>
+  </header>
+  <main>
+    <div class="summary">
+      <p>
+        Welcome to Aperture 42 — a space where astronomy and mathematics converge. This page is a curated collection of cosmic facts, planetary insights, and orbital curiosities. Each entry is a reminder that the universe runs on elegant equations and celestial precision.
+      </p>
+    </div>
+    <div class="fact-grid">
+      <div class="fact-box">
+        <h3>Mercury’s Day</h3>
+        <p>One day on Mercury lasts 176 Earth days due to its slow rotation and orbital resonance.</p>
+      </div>
+      <div class="fact-box">
+        <h3>Saturn’s Density</h3>
+        <p>Saturn is so light it would float in water — its average density is less than that of H₂O.</p>
+      </div>
+      <div class="fact-box">
+        <h3>Earth’s Tilt</h3>
+        <p>Earth’s 23.5° axial tilt causes seasons and affects climate patterns across the globe.</p>
+      </div>
+      <div class="fact-box">
+        <h3>Jupiter’s Magnetosphere</h3>
+        <p>Jupiter has the largest magnetic field in the solar system — 20,000 times stronger than Earth’s.</p>
+      </div>
+      <div class="fact-box">
+        <h3>Venus Rotation</h3>
+        <p>Venus rotates backwards (retrograde) and takes longer to rotate once than to orbit the Sun.</p>
+      </div>
+      <div class="fact-box">
+        <h3>Neptune’s Winds</h3>
+        <p>Neptune hosts the fastest winds in the solar system — reaching up to 1,500 mph.</p>
+      </div>
+      <div class="fact-box">
+        <h3>Moon’s Distance</h3>
+        <p>The Moon drifts away from Earth at about 3.8 cm per year due to tidal interactions.</p>
+      </div>
+      <div class="fact-box">
+        <h3>Solar Math</h3>
+        <p>The Sun converts 600 million tons of hydrogen into helium every second via nuclear fusion.</p>
+      </div>
+    </div>
+  </main>
+  <footer>
+    &copy; 2025 Aperture 42 — Where math meets the stars
+  </footer>
+</body>
+</html>
